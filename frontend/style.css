@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    font-family:"Arial";
+}
+
+.heading{
+    height:60px;
+    background-color:lightblue;
+    font-size:45px;
+    color:rgb(4, 4, 70);
+    padding:5px 0px 0px 5px;
+}
+
+.add-task{
+    display:flex;
+   
+}
+
+.write-task{
+    background-color:#cccccc;
+    width:700px;
+    height:40px;
+    justify-content:space-evenly;
+    border:1px solid white;
+    font-size:20px;
+}
+.add-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.border{
+    border:2px solid transparent;
+}
+.border:hover{
+    border:2px solid black ;
+}
+.add-icon button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:40px;
+    background-color:rgb(209, 206, 38)
+}
